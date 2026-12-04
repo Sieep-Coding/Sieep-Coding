@@ -6,13 +6,13 @@
 <!-- BLOG-POST-LIST:START -->
 | Date | Title |
 | --- | --- |
+| Tue, 01 Dec 2026 | **[Some Thoughts on Sampled Music](https://nickstambaugh.com/posts/some-thoughts-on-sampled-music/)** |
 | Sun, 15 Nov 2026 | **[I Moved A Project to Astro](https://nickstambaugh.com/posts/moving-my-html-file-to-astro/)** |
 | Sat, 07 Nov 2026 | **[Making 'Flowers': A Breakdown of Arrangement, Technique, and Sound Choice](https://nickstambaugh.com/posts/making-flowers-arrangement-technique-sound-design/)** |
 | Sun, 01 Nov 2026 | **[Making 'Last Known Location'](https://nickstambaugh.com/posts/making-last-known-location/)** |
 | Sat, 24 Oct 2026 | **[Getting GTA IV Running on CachyOS (Without the Rockstar Launcher)](https://nickstambaugh.com/posts/gta-iv-cachyos/)** |
 | Thu, 22 Oct 2026 | **[Making 'Isotope'](https://nickstambaugh.com/posts/making-isotope/)** |
 | Sun, 11 Oct 2026 | **[Making 'Micaela'](https://nickstambaugh.com/posts/making-micaela/)** |
-| Thu, 08 Oct 2026 | **[Making 'Cross Rhodes'](https://nickstambaugh.com/posts/making-cross-rhodes/)** |
 
 <!-- BLOG-POST-LIST:END -->
 
