@@ -6,13 +6,13 @@
 <!-- BLOG-POST-LIST:START -->
 | Date | Title |
 | --- | --- |
+| Tue, 08 Dec 2026 | **[Learning TDD in C# With xUnit](https://nickstambaugh.com/posts/test-driven-development-csharp-xunit-beginners-guide/)** |
+| Tue, 08 Dec 2026 | **[Creating Dynamic Routes Using Astro and TypeScript](https://nickstambaugh.com/posts/astro-dynamic-routing-tutorial/)** |
 | Mon, 07 Dec 2026 | **[FLkey 61 MK2: A Review of Novation's Excellent MIDI Controller](https://nickstambaugh.com/posts/novation-flkey-61-mk2-review/)** |
 | Sun, 06 Dec 2026 | **[FL Studio 2026.2 First Impressions](https://nickstambaugh.com/posts/fl-studio-2026-2-first-impressions/)** |
 | Fri, 04 Dec 2026 | **[I Added a Search Box and Broke Jest: Lesson's From Enterprise Software Development](https://nickstambaugh.com/posts/i-added-a-search-box-and-broke-jest/)** |
 | Tue, 01 Dec 2026 | **[Some Thoughts on Sampled Music](https://nickstambaugh.com/posts/some-thoughts-on-sampled-music/)** |
 | Sun, 15 Nov 2026 | **[I Moved A Project to Astro](https://nickstambaugh.com/posts/moving-my-html-file-to-astro/)** |
-| Sat, 07 Nov 2026 | **[Making 'Flowers': A Breakdown of Arrangement, Technique, and Sound Choice](https://nickstambaugh.com/posts/making-flowers-arrangement-technique-sound-design/)** |
-| Sun, 01 Nov 2026 | **[Making 'Last Known Location'](https://nickstambaugh.com/posts/making-last-known-location/)** |
 
 <!-- BLOG-POST-LIST:END -->
 
