@@ -1,6 +1,6 @@
-## [nickstambaugh.com](https://www.nickstambaugh.com)
+# [nickstambaugh.com](https://www.nickstambaugh.com)
 
-### Latest blog entries
+## Latest blog entries
 <!-- BLOG-POST-LIST:START -->
 
 <!-- BLOG-POST-LIST:START -->
@@ -17,7 +17,14 @@
 <!-- BLOG-POST-LIST:END -->
 
 
-### Listen to my music
+## Some Projects
+[Check Your Lua](https://github.com/Sieep-Coding/Check-Your-Lua) – A minimal, single-file Lua testing framework. [Documentation](https://learn-lua-with-tests.vercel.app/).
+
+[Snow Simulation](https://github.com/Sieep-Coding/snow-simulation) - Interactive GUI Snowfall Simulation Created in C & Raylib.
+
+[ffedit.go](https://github.com/Sieep-Coding/ffedit) - A single file wrapper for common ffmpeg functions I use to edit my videos. [Page](https://www.nickstambaugh.com/ffedit).
+
+## Stream my music
 [![Music Website](https://img.shields.io/badge/Music_Site-003333?style=flat-square&logo=applemusic&logoColor=white)](https://www.nickstambaugh.com/music)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@sieep00)
 [![SoundCloud](https://img.shields.io/badge/SoundCloud-FF5500?style=flat-square&logo=soundcloud&logoColor=white)](https://soundcloud.com/sieep00)
