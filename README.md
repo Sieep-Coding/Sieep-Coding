@@ -20,7 +20,7 @@
 ## Some Projects
 [Check Your Lua](https://github.com/Sieep-Coding/Check-Your-Lua) – A minimal, single-file Lua testing framework. [Documentation](https://learn-lua-with-tests.vercel.app/).
 
-[Snow Simulation](https://github.com/Sieep-Coding/snow-simulation) - Interactive GUI Snowfall Simulation Created in C & Raylib.
+[Snow Simulation](https://github.com/Sieep-Coding/snow-simulation) - Interactive GUI Snowfall Simulation Created in C & Raylib [Page](https://www.nickstambaugh.com/snow-simulation).
 
 [ffedit.go](https://github.com/Sieep-Coding/ffedit) - A single file wrapper for common ffmpeg functions I use to edit my videos. [Page](https://www.nickstambaugh.com/ffedit).
 
