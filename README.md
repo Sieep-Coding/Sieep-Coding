@@ -6,13 +6,13 @@
 <!-- BLOG-POST-LIST:START -->
 | Date | Title |
 | --- | --- |
+| Tue, 15 Dec 2026 | **[Making 'Somewhere In Static' on the Akai MPC Sample](https://nickstambaugh.com/posts/making-somewhere-in-static-akai-mpc-sample/)** |
+| Tue, 15 Dec 2026 | **[Extending My Lua Unit Testing Framework: Assertions and Hooks](https://nickstambaugh.com/posts/lua-unit-testing-framework-adding-assertions-and-hooks/)** |
 | Mon, 14 Dec 2026 | **[Unit Testing Legacy ERP Integrations in C# with xUnit and Moq](https://nickstambaugh.com/posts/unit-testing-microsoft-dynamics-ax-2009-csharp-xunit-moq/)** |
 | Fri, 11 Dec 2026 | **[Akai MPC Sample Review: First Impressions of the Standalone Sampler](https://nickstambaugh.com/posts/akai-mpc-sample-review-first-impressions/)** |
 | Thu, 10 Dec 2026 | **[Building a Lua Unit Testing Framework](https://nickstambaugh.com/posts/building-a-lua-unit-testing-framework/)** |
 | Wed, 09 Dec 2026 | **[Calling Stored Procedures From C#](https://nickstambaugh.com/posts/calling-stored-procedures-from-csharp/)** |
 | Tue, 08 Dec 2026 | **[Learning TDD in C# With xUnit](https://nickstambaugh.com/posts/test-driven-development-csharp-xunit-beginners-guide/)** |
-| Tue, 08 Dec 2026 | **[Creating Dynamic Routes Using Astro and TypeScript](https://nickstambaugh.com/posts/astro-dynamic-routing-tutorial/)** |
-| Mon, 07 Dec 2026 | **[FLkey 61 MK2: A Review of Novation's Excellent MIDI Controller](https://nickstambaugh.com/posts/novation-flkey-61-mk2-review/)** |
 
 <!-- BLOG-POST-LIST:END -->
 
