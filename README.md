@@ -6,13 +6,13 @@
 <!-- BLOG-POST-LIST:START -->
 | Date | Title |
 | --- | --- |
+| Thu, 17 Dec 2026 | **[On AI](https://nickstambaugh.com/posts/on-ai/)** |
+| Thu, 17 Dec 2026 | **[Making 'Afterimage' on the Akai MPC Sample](https://nickstambaugh.com/posts/making-afterimage-akai-mpc-sample/)** |
 | Tue, 15 Dec 2026 | **[Making 'Somewhere In Static' on the Akai MPC Sample](https://nickstambaugh.com/posts/making-somewhere-in-static-akai-mpc-sample/)** |
 | Tue, 15 Dec 2026 | **[Extending My Lua Unit Testing Framework: Assertions and Hooks](https://nickstambaugh.com/posts/lua-unit-testing-framework-adding-assertions-and-hooks/)** |
 | Mon, 14 Dec 2026 | **[Unit Testing Legacy ERP Integrations in C# with xUnit and Moq](https://nickstambaugh.com/posts/unit-testing-microsoft-dynamics-ax-2009-csharp-xunit-moq/)** |
 | Fri, 11 Dec 2026 | **[Akai MPC Sample Review: First Impressions of the Standalone Sampler](https://nickstambaugh.com/posts/akai-mpc-sample-review-first-impressions/)** |
 | Thu, 10 Dec 2026 | **[Building a Lua Unit Testing Framework](https://nickstambaugh.com/posts/building-a-lua-unit-testing-framework/)** |
-| Wed, 09 Dec 2026 | **[Calling Stored Procedures From C#](https://nickstambaugh.com/posts/calling-stored-procedures-from-csharp/)** |
-| Tue, 08 Dec 2026 | **[Learning TDD in C# With xUnit](https://nickstambaugh.com/posts/test-driven-development-csharp-xunit-beginners-guide/)** |
 
 <!-- BLOG-POST-LIST:END -->
 
