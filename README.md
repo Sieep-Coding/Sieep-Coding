@@ -18,7 +18,7 @@
 
 
 ## Some Projects
-[Check Your Lua](https://github.com/Sieep-Coding/Check-Your-Lua) – A minimal, single-file Lua testing framework.
+[Check Your Lua](https://github.com/Sieep-Coding/Check-Your-Lua) – A minimal, single-file Lua testing framework. [Page](https://www.nickstambaugh.com/check-your-lua).
 
 [Snow Simulation](https://github.com/Sieep-Coding/snow-simulation) - Interactive GUI Snowfall Simulation Created in C & Raylib. [Page](https://www.nickstambaugh.com/snow-simulation).
 
